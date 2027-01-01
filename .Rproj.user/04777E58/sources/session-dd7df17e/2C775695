@@ -3,7 +3,7 @@
     "path": "~/GitHub/mywebsite.github.io/contact.qmd",
     "project_path": "contact.qmd",
     "type": "quarto_markdown",
-    "hash": "42814372",
+    "hash": "0",
     "contents": "",
     "dirty": false,
     "created": 1798819606280.0,
@@ -19,7 +19,8 @@
         "rmdVisualCollapsedChunks": "",
         "cursorPosition": "0,0",
         "scrollLine": "0",
-        "rmdVisualModeLocation": "356:115.33333587646484"
+        "rmdVisualModeLocation": "356:115.33333587646484",
+        "docOutlineSize": "110"
     },
     "folds": "",
     "lastKnownWriteTime": 1798821658,
