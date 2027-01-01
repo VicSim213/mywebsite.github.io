@@ -8,12 +8,13 @@ website:
     left:
       - text: "Home"
         href: index.qmd
+      - text: "About"
+        href: about.qmd
       - text: "Fitness & PT"
         href: fitness.qmd
       - text: "Women's Health"
         href: womens-health.qmd
-      - text: "About"
-        href: about.qmd
+
       # - text: "MPH & Research"
       #   href: mph.qmd
     right:
@@ -21,7 +22,7 @@ website:
         href: contact.qmd
   page-footer:
     center: |
-      Questions about classes, PT, or dignity boxes? [Get in touch](contact.qmd) | © 2027 Fit With Vic
+      Got a question? [Get in touch](contact.qmd) | © 2027 Fit With Vic
 
 format:
   html:
