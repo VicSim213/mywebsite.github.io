@@ -8,16 +8,16 @@ website:
   title: "Fit With Vic"
   navbar:
     left:
-      - text: "Home"
+          - text: "Home"
         href: index.qmd
-      - text: "Fitness & PT"
+          - text: "Fitness & PT"
         href: fitness.qmd
-      - text: "Women's Health"
+          - text: "Women's Health"
         href: womens-health.qmd
-      - text: "About"
+          - text: "About"
         href: about.qmd
     right:
-      - text: "Contact"
+          - text: "Contact"
         href: contact.qmd
   page-footer:
     center: "Questions about classes, PT, or dignity boxes? [Get in touch](contact.qmd) | © 2027 Fit With Vic"

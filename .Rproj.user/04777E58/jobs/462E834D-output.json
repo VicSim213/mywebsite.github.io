@@ -1,0 +1,2 @@
+[1,"==> quarto preview --render all --no-watch-inputs --no-browse\n\n"]
+[1,"ERROR: YAMLException: bad indentation of a mapping entry (C:\\Users\\ria_u\\Documents\\GitHub\\mywebsite.github.io\\_quarto.yml, 12:9)\n11:           - text: \"Home\"\n12:         href: index.qmd\n           ~~\n13:           - text: \"Fitness & PT\"\n"]

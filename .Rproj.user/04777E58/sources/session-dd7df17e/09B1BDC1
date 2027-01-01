@@ -3,7 +3,7 @@
     "path": "~/GitHub/mywebsite.github.io/_quarto.yml",
     "project_path": "_quarto.yml",
     "type": "yaml",
-    "hash": "1016243693",
+    "hash": "1367612976",
     "contents": "",
     "dirty": false,
     "created": 1798824519775.0,
@@ -12,15 +12,15 @@
     "properties": {
         "source_window_id": "",
         "Source": "Source",
-        "cursorPosition": "28,14",
+        "cursorPosition": "27,10",
         "scrollLine": "10"
     },
     "folds": "",
-    "lastKnownWriteTime": 1798825138,
+    "lastKnownWriteTime": 1798825463,
     "encoding": "UTF-8",
     "collab_server": "",
     "source_window": "",
-    "last_content_update": 1798825138521,
+    "last_content_update": 1798825463636,
     "read_only": false,
     "read_only_alternatives": []
 }
