@@ -1,7 +1,8 @@
 project:
   type: website
   output-dir: docs
-
+  resources:
+  0: CNAME
 website:
   title: "Fit With Vic"
   navbar:
