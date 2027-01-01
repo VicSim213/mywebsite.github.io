@@ -1,11 +1,9 @@
 ---
-title: "my-website"
+title: "Home"
 ---
 
-This is a Quarto website.
+## Fit With Vic
 
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
+Fun, welcoming fitness classes for women in Dundee—whatever your starting point. Whether you prefer joining our friendly Wednesday night group sessions in person, logging in for a live online class from your living room, or exploring one-to-one personal training tailored to your space and goals, the focus is always on building strength, confidence, and moving in a way that feels good. Alongside teaching, I'm passionate about women's health and tackling everyday barriers to exercise and proud to offer a digity box for both period and bladder support.
 
-```{r}
-1 + 1
-```
+Ready to get started? Check out my [Fitness & PT](fitness.qmd) schedule, learn more on my [About](about.qmd) page, or [get in touch](contact.qmd) to book your spot.
