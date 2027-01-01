@@ -2,8 +2,14 @@
 title: "About"
 ---
 
-About this site
+Hi, I'm **Vic**—a qualified fitness instructor, personal trainer, and someone commited to helping us all become just a little bit fitter.
 
-```{r}
-1 + 1
-```
+As someone who used to hate exercise and could barely run for the bus, I found a love of running which led me to complete the London marathon, I truly belive we can all enjoy moving our bodies more. Now my love is scuba diving, something that has taken me all over Scotland to places I had never visited before. Yes, there is plenty to see in Scotland, although it can get a bit cold!
+
+I qualified as a fitness instructor after my daughter was born, believing that if I was teaching the class then there were no excuses and I had to go along. Since then I have taught at many different gyms across Dundee and Angus. As well as my own Wednesday night classes I also now teach at the Sports and Active Health (University of Dundee gym).
+
+Alongside running **Fit With Vic**, I bring years of experience in people management and supporting others to build confidence at their own pace. I believe movement should feel welcoming, realistic, and judgement-free, whether you're stepping into a Wednesday night class for the first time, joining me online from your living room, or working together one-to-one.
+
+Outside of teaching, I'm passionate about women's health and breaking down everyday stigma around topics that don't get talked about enough—which led me to set up funded period and bladder dignity boxes for my Wednesday classes. I'm also studying towards a Master of Public Health (MPH), combining hands-on classes with a broader focus on health inequalities and wellbeing.
+
+If you have a question about classes, personal training, or women's health projects, feel free to [get in touch](contact.qmd).
