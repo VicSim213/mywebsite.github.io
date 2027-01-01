@@ -1,13 +1,13 @@
 {
     "id": "D85A8C80",
-    "path": "C:/Users/ria_u/OneDrive - University of Dundee/Documents/my-website/index.qmd",
+    "path": "~/GitHub/mywebsite.github.io/index.qmd",
     "project_path": "index.qmd",
     "type": "quarto_markdown",
-    "hash": "0",
+    "hash": "618602964",
     "contents": "",
     "dirty": false,
     "created": 1798806187346.0,
-    "source_on_save": false,
+    "source_on_save": true,
     "relative_order": 1,
     "properties": {
         "rmdVisualMode": "true",
@@ -16,14 +16,16 @@
         "Source": "Source",
         "docOutlineVisible": "1",
         "rmdVisualCollapsedChunks": "",
-        "rmdVisualModeLocation": "29:0"
+        "rmdVisualModeLocation": "280:0",
+        "cursorPosition": "4,0",
+        "scrollLine": "0"
     },
     "folds": "",
-    "lastKnownWriteTime": 1798806185,
+    "lastKnownWriteTime": 1798818248,
     "encoding": "UTF-8",
     "collab_server": "",
     "source_window": "",
-    "last_content_update": 1798806185,
+    "last_content_update": 1798818248745,
     "read_only": false,
     "read_only_alternatives": []
 }
