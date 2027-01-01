@@ -1,21 +1,29 @@
 project:
   type: website
   output-dir: docs
+
 website:
-  title: "my-website"
+  title: "Fit With Vic"
   navbar:
     left:
-      - href: index.qmd
-        text: Home
-      - about.qmd
+      - text: "Home"
+        href: index.qmd
+      - text: "Fitness & PT"
+        href: fitness.qmd
+      - text: "Women's Health"
+        href: womens-health.qmd
+      - text: "About"
+        href: about.qmd
+      # - text: "MPH & Research"
+      #   href: mph.qmd
+    right:
+      - text: "Contact"
+        href: contact.qmd
+  page-footer:
+    center: |
+      Questions about classes, PT, or dignity boxes? [Get in touch](contact.qmd) | © 2027 Fit With Vic
 
 format:
   html:
-    theme:
-      - cosmo
-      - brand
-    css: styles.css
-    toc: true
-
-editor: visual
-
+    theme: cosmo
+    toc: false
