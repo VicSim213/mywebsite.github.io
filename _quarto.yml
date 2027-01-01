@@ -2,28 +2,25 @@ project:
   type: website
   output-dir: docs
   resources:
-  0: CNAME
+    - CNAME
+
 website:
   title: "Fit With Vic"
   navbar:
     left:
       - text: "Home"
         href: index.qmd
-      - text: "About"
-        href: about.qmd
       - text: "Fitness & PT"
         href: fitness.qmd
       - text: "Women's Health"
         href: womens-health.qmd
-
-      # - text: "MPH & Research"
-      #   href: mph.qmd
+      - text: "About"
+        href: about.qmd
     right:
       - text: "Contact"
         href: contact.qmd
   page-footer:
-    center: |
-      Got a question? [Get in touch](contact.qmd) | © 2027 Fit With Vic
+    center: "Questions about classes, PT, or dignity boxes? [Get in touch](contact.qmd) | © 2027 Fit With Vic"
 
 format:
   html:
